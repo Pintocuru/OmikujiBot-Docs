@@ -1,6 +1,6 @@
 # おみくじ BOT 中仙道の村きつね OmikujiBot HonjoFox README
 
-最終更新日：2026/02/18
+最終更新日：2026/10/22
 
 配信者のためのコメントアプリ「わんコメ」で使用できる、 テンプレートです。
 
@@ -23,7 +23,7 @@
 ### 古いきつねがぼやきます
 
 - 「中世（江戸幕府期）の日本、宿場町の外れに暮らすきつね」をテーマに、オリジナルキャラクター「中仙道の村きつね」を作りました。
-	- 宿場町の外れにひっそりと暮らす、齢を重ねた古いきつね。人々の営みを静かに見守り続けています。
+  - 宿場町の外れにひっそりと暮らす、齢を重ねた古いきつね。人々の営みを静かに見守り続けています。
 
 ### シーン別・活用例
 
@@ -34,24 +34,26 @@
 - **ゲーム配信**
   - ゲームに集中していても、BOT が代わりに挨拶してくれるので、初見さんを見逃しません。
 
+
+
 ### 「中仙道の村きつね」のキャラクター設定
 
 ![](images/260218_1.webp)
 
 - **性格**
-	- **長命ゆえの達観**があり、人の営みを眺めるのが好き。
-	- ぼやきは多いが、根は優しく、困っている者を見ると放っておけない。
-	- 人間に慣れており、旅人の話を聞くのが楽しみ。
-	- 「観察」が趣味で、相手の表情や仕草から心情を読み取るのが得意。
-	- 油揚げが好きで、宿場町の店にも詳しい。
+  - **長命ゆえの達観**があり、人の営みを眺めるのが好き。
+  - ぼやきは多いが、根は優しく、困っている者を見ると放っておけない。
+  - 人間に慣れており、旅人の話を聞くのが楽しみ。
+  - 「観察」が趣味で、相手の表情や仕草から心情を読み取るのが得意。
+  - 油揚げが好きで、宿場町の店にも詳しい。
 - **口調**
-	- 一人称は **「わっち」**
-	- 二人称は **「そなた」**
-	- 語尾は **「〜じゃ」「〜のう」** を自然に使用
-	- 古風だが堅苦しくなく、どこか柔らかい年長者の声色。
+  - 一人称は **「わっち」**
+  - 二人称は **「そなた」**
+  - 語尾は **「〜じゃ」「〜のう」** を自然に使用
+  - 古風だが堅苦しくなく、どこか柔らかい年長者の声色。
 - **見た目**
-	- 年齢：20 歳ほど。人間の年齢なら 140 歳。
-	- 見た目：人の姿になると、20 歳ほどの若い女性になる
+  - 年齢：20 歳ほど。人間の年齢なら 140 歳。
+  - 見た目：人の姿になると、20 歳ほどの若い女性になる
 
 ## インストール (Installation)
 
@@ -60,6 +62,8 @@
 3. [【推奨】おみくじ BOT 演出用 WordParty2.0 の導入方法](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/OmikenWordParty/README.md#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95-installation)
 	- [おみくじ BOT 演出用 WordParty2.0 とは?](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/OmikenWordParty/README.md#%E3%81%93%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%81%AF%E4%BD%95features)
 4. [おみくじBOT コンフィグエディター PRO (有料版) のご案内](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/installation/Installation_51_ProUpgradeTemplate.md)
+
+
 
 ## つかいかた (Usage)
 
@@ -70,6 +74,7 @@
 - 配信で実際に使う前に、**わんコメのコメントテスターで動作確認**することをおすすめします。
 - コメントテスターは、わんコメのメニューから「コメントテスター」を選択してご利用ください。
 - OBS 等のストリーミング配信アプリに正しく導入されていれば、コメントに「おみくじ」などのキーワードを送信することで発動します。
+
 
 ### きつねのぼやき
 
@@ -95,12 +100,15 @@
   - `NEWコメント` + `再訪` : 久しぶり（前回コメントから 1 週間以上経過）
   - `再訪` : 配信枠での初回コメント
 
+
+
 ### ギフトのお礼
 
 > 発動条件 : 1 ポイント以上のスパチャ・ギフト・ビット・お茶爆等
 
 - ギフトに対して、BOT コメントを表示することが出来ます。
 - ギフトに対するリアクションは、わんコメのギフト用読み上げ機能や、 WordPatry 機能で様々な演出が可能なので、控えめに設定しています。
+
 
 ### コメント数チェック (配信内・個人総合)
 
@@ -109,11 +117,13 @@
 - 配信内でのコメント数と、個人の総合コメント数を参照して、特定の回数で BOT がコメントしてくれます。
 - デフォルトでは、50 回、または 100 回ごとにお知らせのトースト表示をしてくれます。
 
+
 ### コメント数を確認する
 
 > 発動ワード : `コメント`
 
 - これまでに投稿したコメント数を、わんコメが起動していた配信枠の範囲でカウントし、結果をトースト通知で表示します。
+
 
 ## カスタマイズ（Customization）
 
@@ -125,8 +135,12 @@
 	- 付属されていない場合、新しく導入する必要があります。[コンフィグエディターの新規導入](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/installation/Installation_52_VersionUp.md) をご覧ください。
 - アプリと同じフォルダにある **`ConfigMaker.html`** を開くと起動できます。
 - 詳しくは [おみくじ BOT コンフィグエディター README](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/README.md) をご覧ください。
+
+
+
 - おみくじの内容は、あなたの配信に合わせて**内容を自由にカスタマイズ**できます。
 - ただし、使用している**キャラクターには著作権があります**ので、原作やイラスト制作者の方々へのご配慮をお願いします。
+
 
 ## よくある質問 (FAQ)
 
@@ -162,10 +176,12 @@
 - [Q. エディターで、おみくじの動作を確認するには](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/faq/23_OmikujiEdit/faq_2303_OmikujiConfirmation.md)
 - [Q. プレースホルダーでおみくじのバリエーションを増やす](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/ContentPlaceholder.md)
 - [Q. プレースホルダー チートシート](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/ContentPlaceholderCheatSheet.md)
-- [Q. 変数プレースホルダーとは](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/VariablePlaceholder.md)
-- [Q. 変数プレースホルダー チートシート](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/VariablePlaceholderCheatSheet.md)
+- [Q. 評価ブロック (変数プレースホルダー)とは](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/VariablePlaceholder.md)
+- [Q. 評価ブロック (変数プレースホルダー) チートシート](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/core/ConfigEditor/sub/VariablePlaceholderCheatSheet.md)
 - [Q. おみくじ表示時にサウンドを鳴らす](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/faq/23_OmikujiEdit/faq_2304_OmikujiSound.md)
 - [Q. おみくじ表示時にWordpartyを鳴らす](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/faq/23_OmikujiEdit/faq_2305_OmikujiWordparty.md)
+
+
 
 #### 「中山道」じゃないの？
 
@@ -175,6 +191,7 @@
 ## トラブルシューティング (Troubleshooting)
 
 わんコメの機能については [トラブルシューティング](https://onecomme.com/docs/trouble-shooting) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
+
 
 ### 設定・表示・音声関連
 
@@ -186,6 +203,8 @@
 
 - [Q. コメントでおみくじが反応しない](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/troubleshooting/12_infoOmikujiBot/trouble_1204_CommentOmikuji.md)
 - [Q. おみくじが Youtube のコメントに反映されていない](https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/template/troubleshooting/12_infoOmikujiBot/trouble_1205_OmikujiPlatform.md)
+
+
 
 ## クレジット（Credits）
 
@@ -220,6 +239,8 @@
 - 本ソフトウェアは、Github、または BOOTH にて提供される各パッケージに含まれる形でのみ配布されます。
 - 改変・逆コンパイル・再販売も禁止されています。
 
+
+
 ## バージョン情報 (Version)
 
 ### ver.260218
@@ -227,8 +248,11 @@
 - **おみくじ BOT のバージョン**: v2.1.0
 - 新規作成
 
+
 ---
 
 作成者：Pintocuru(せすじピンとしてます) @pintocuru
 
 [Twitter](https://twitter.com/pintocuru) | [YouTube](https://www.youtube.com/@pintocuru)
+
+<%* await tp.user.expandEmbeds(tp,'ja') %>
